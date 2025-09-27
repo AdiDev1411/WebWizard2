@@ -1,6 +1,11 @@
 # Real-Time Chat Application
 
 A modern real-time chat application built with Next.js, Supabase authentication, and Socket.io for instant messaging.
+<img width="1829" height="959" alt="image" src="https://github.com/user-attachments/assets/2706b5dc-d97b-4137-a21b-05e0b5f28402" />
+<img width="1835" height="909" alt="image" src="https://github.com/user-attachments/assets/cc3537c7-0571-4362-8d9e-be172b9d86fc" />
+<img width="1850" height="814" alt="image" src="https://github.com/user-attachments/assets/3ab19bbd-2c41-4788-b072-c195914fee24" />
+
+
 
 ## Features
 
